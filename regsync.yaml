@@ -26396,6 +26396,12 @@ sync:
 - source: registry.suse.com/bci/bci-micro:16.0-23.2
   target: stgregistry.suse.com/rancher/mirrored-bci-micro:16.0-23.2
   type: image
+- source: registry.suse.com/bci/bci-init:16
+  target: registry.suse.com/rancher/mirrored-bci-init:16
+  type: image
+- source: registry.suse.com/bci/bci-init:16
+  target: stgregistry.suse.com/rancher/mirrored-bci-init:16
+  type: image
 - source: registry.suse.com/rancher/elemental-operator:1.4.2
   target: docker.io/rancher/mirrored-elemental-operator:1.4.2
   type: image
